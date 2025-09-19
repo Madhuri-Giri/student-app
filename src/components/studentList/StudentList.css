@@ -1,0 +1,154 @@
+.StudentMain {
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  padding: 2rem 1rem;
+  background: url("https://t4.ftcdn.net/jpg/06/91/05/19/360_F_691051962_GFhQPOAXABmf7l706q89b2PFh6FnB1kI.jpg") center/cover no-repeat;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.StudentContent {
+  width: 100%;
+  background: rgba(30, 30, 30, 0.85);
+  border-radius: 12px;
+  padding: 2rem;
+  color: #fff;
+}
+
+.student-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1.5rem;
+  flex-wrap: wrap;
+}
+
+.student-title {
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
+.student-add-btn {
+  background-color: #fff;
+  color: #222;
+  border: none;
+  padding: 8px 15px;
+  border-radius: 6px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.student-add-btn:hover {
+  background-color: #000;
+  color: #fff;
+}
+
+.student-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.student-table th,
+.student-table td {
+  padding: 12px 15px;
+  text-align: center;
+  font-size: 0.95rem;
+  color: #fff;
+}
+
+.student-table thead {
+  background-color: rgba(0,0,0,0.6);
+}
+
+.student-table tbody tr:nth-child(even) {
+  background-color: rgba(255, 255, 255, 0.05);
+}
+
+.no-data {
+  text-align: center;
+  padding: 20px;
+  font-style: italic;
+  color: #ccc;
+}
+
+.btn-view,
+.btn-edit {
+  border: none;
+  padding: 6px 10px;
+  margin: 0 3px;
+  border-radius: 5px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn-view {
+  background-color: #17a2b8;
+  color: #fff;
+}
+
+.btn-view:hover {
+  background-color: #117a8b;
+}
+
+.btn-edit {
+  background-color: #ffc107;
+  color: #222;
+}
+
+.btn-edit:hover {
+  background-color: #e0a800;
+}
+.btn-delete {
+  border: none;
+  padding: 6px 10px;
+  margin: 0 3px;
+  border-radius: 5px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: 0.3s;
+  background-color: #dc3545;
+  color: #fff;
+}
+
+.btn-delete:hover {
+  background-color: #a71d2a;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .student-table thead {
+    display: none;
+  }
+
+  .student-table tr {
+    display: block;
+    margin-bottom: 15px;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 8px;
+    overflow: hidden;
+  }
+
+  .student-table td {
+    display: flex;
+    justify-content: space-between;
+    padding: 10px;
+    text-align: left;
+    border: none;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+  }
+
+  .student-table td:last-child {
+    border-bottom: none;
+  }
+
+  .student-table td::before {
+    content: attr(data-label);
+    font-weight: bold;
+    color: #ccc;
+  }
+}

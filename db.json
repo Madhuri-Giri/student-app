@@ -1,0 +1,33 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "email": "admin@gmail.com",
+      "password": "U2FsdGVkX1+a40UdSgmPGEufj0cfLmi2Fkm9CeMY13Q="
+    }
+  ],
+  "students": [
+    {
+      "id": "76f6",
+      "fullName": "Mahi Giri",
+      "email": "mahi@gmail.com",
+      "phone": "7898765456",
+      "dob": "2002-01-04",
+      "gender": "Female",
+      "address": "Betma Road indore",
+      "course": "A213",
+      "password": "U2FsdGVkX1/NI7lcVyaAwixaRLw6ZUdpu5y5BeW54fg="
+    },
+    {
+      "id": "6098",
+      "fullName": "Madhuri",
+      "email": "madhuri@gmail.com",
+      "phone": "6789543245",
+      "dob": "2002-12-03",
+      "gender": "Female",
+      "address": "Indore",
+      "course": "A124",
+      "password": "U2FsdGVkX1/Fgew/t6BnWnnBflTMEzSZyssiPUOMz6M="
+    }
+  ]
+}
